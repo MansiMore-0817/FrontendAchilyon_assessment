@@ -29,7 +29,7 @@ The entire UI is **data-driven**, consuming JSON from `/api/data`, making the st
 
 | Resource | Link |
 |---------|------|
-| 🌐 **Live Deployed URL** | _https://your-vercel-url.vercel.app_ |
+| 🌐 **Live Deployed URL** | https://frontend-achilyon-assessment.vercel.app/ |
 | 📦 **GitHub Repository** | https://github.com/MansiMore-0817/achilyon_assessment |
 
 ---
@@ -115,7 +115,7 @@ API routes work in production
 
 Layout and static assets render correctly
 
-Live Demo: add your Vercel link here
+Live Demo: https://frontend-achilyon-assessment.vercel.app/
 📂 GitHub Repo: https://github.com/MansiMore-0817/achilyon_assessment
 
 ## Features Implemented
@@ -150,4 +150,5 @@ npm run dev
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/mansimore0817)
 
 <p align="center">Built by <b>Mansi More</b> • moremansi1707@gmail.com</p>
+
 
