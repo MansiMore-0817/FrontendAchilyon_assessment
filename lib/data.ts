@@ -1,5 +1,4 @@
-// Shared data module - used by both API route and page component
-// This demonstrates the data structure while keeping API routes functional
+
 
 export const siteData = {
   hero: {
